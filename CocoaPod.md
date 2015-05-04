@@ -7,7 +7,7 @@ $ /usr/bin/git pull --ff-only
 ```
 pod install --verbose --no-repo-update
 ```
-但这种方式就是，你本地的repo时陈旧的，无法得到library最新版本。仔细查了下文档，cocoapods spec repository存在｀~/.cocoapods/repos/master｀， 进入这个地址， 发现它本身就是一个git repository, 运行`git pull`, 然后使用上条命令就可以了。
+但这种方式就是，你本地的repo时陈旧的，无法得到library最新版本。仔细查了下文档，cocoapods spec repository存在`~/.cocoapods/repos/master`， 进入这个地址， 发现它本身就是一个git repository, 运行`git pull`, 然后使用上条命令就可以了。
 
 # 重复载入Mantle
 在项目使用了MTLFMDBAdapter， 然后再UT中对它进行测试，开始是这样
