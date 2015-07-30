@@ -12,6 +12,7 @@
 ```
 pod 'Reveal-iOS-SDK', :configurations => ['Debug']
 ```
+
 # Open source git
 * [GitLab](https://about.gitlab.com/)
 * [OSChina](http://git.oschina.net/)
