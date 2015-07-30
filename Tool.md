@@ -1,5 +1,5 @@
-# Debugging
-[chisel](https://github.com/facebook/chisel)
+###### Debugging
+* [chisel](https://github.com/facebook/chisel)
 
 ###### Design
 * 设计图标注: [pixel winch](http://www.ricciadams.com/projects/pixel-winch)
@@ -13,6 +13,6 @@
 pod 'Reveal-iOS-SDK', :configurations => ['Debug']
 ```
 
-# Open source git
+####### Open source git
 * [GitLab](https://about.gitlab.com/)
 * [OSChina](http://git.oschina.net/)
